@@ -4,23 +4,27 @@
   "source_email": "ap-demo@example.com",
   "action": "extract_invoice",
   "invoice_number": "INV-2026-0419",
+  "po_number": "PO-88412",
   "vendor": "Northwind Logistics Example Ltd.",
+  "issue_date": "2026-12-01",
+  "due_date": "2026-12-31",
   "currency": "USD",
-  "total_usd": 1480.50,
+  "tax_rate": "0.10",
   "line_items": [
     {
       "sku": "LOG-100",
       "description": "Freight Handling",
       "qty": 2,
-      "unit_price": 620.25
+      "unit_price": "620.25"
     },
     {
       "sku": "LOG-204",
       "description": "Customs Documentation",
       "qty": 1,
-      "unit_price": 240.00
+      "unit_price": "240.00"
     }
   ],
+  "total_usd": "1628.55",
   "metadata": {
     "environment": "dummy_sandbox",
     "note": "Synthetic invoice payload only; never store real client PII."

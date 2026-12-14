@@ -1,0 +1,17 @@
+INVOICE
+Vendor: Northwind Logistics Example Ltd.
+Vendor Email: ap-demo@example.com
+Invoice Number: INV-2026-0419
+PO Number: PO-88412
+Issue Date: 2026-12-01
+Due Date: 2026-12-31
+Currency: USD
+
+Line Items:
+- SKU: LOG-100 | Description: Freight Handling | Qty: 2 | Unit Price: 620.25 | Line Total: 1240.50
+- SKU: LOG-204 | Description: Customs Documentation | Qty: 1 | Unit Price: 240.00 | Line Total: 240.00
+
+Subtotal: 1480.50
+Tax Rate: 10%
+Tax Amount: 148.05
+Total Due: 1628.55

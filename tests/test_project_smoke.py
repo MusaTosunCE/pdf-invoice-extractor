@@ -20,6 +20,7 @@ class TestProjectSmoke(unittest.TestCase):
         result = run_pipeline(sample)
         self.assertEqual(result["status"], "processed")
         self.assertEqual(result["record_id"], sample["record_id"])
+        self.assertEqual(result["audit"]["audit_status"], "APPROVED")
 
     def test_invalid_payload_rejected(self) -> None:
         with self.assertRaises(ValueError):
@@ -35,7 +36,7 @@ class TestProjectSmoke(unittest.TestCase):
                     url="https://api.example.com/v1/items",
                     code=429,
                     msg="Too Many Requests",
-                    hdrs=None,
+                    hdrs={"Retry-After": "0.001"},
                     fp=io.BytesIO(b""),
                 )
             return "ok"

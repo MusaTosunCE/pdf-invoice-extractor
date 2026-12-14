@@ -1,0 +1,17 @@
+INVOICE
+Vendor: Apex Freight Example Co.
+Vendor Email: billing-demo@example.com
+Invoice Number: INV-2026-0991
+PO Number: PO-77210
+Issue Date: 2026-12-03
+Due Date: 2026-12-18
+Currency: USD
+
+Line Items:
+- SKU: FRT-310 | Description: Priority Air Freight | Qty: 2 | Unit Price: 400.00 | Line Total: 800.00
+- SKU: FRT-312 | Description: Warehouse Palletizing | Qty: 3 | Unit Price: 50.00 | Line Total: 150.00
+
+Subtotal: 950.00
+Tax Rate: 10%
+Tax Amount: 95.00
+Total Due: 1195.00
