@@ -1,0 +1,28 @@
+{
+  "record_id": "inv-demo-0001",
+  "project": "pdf-invoice-extractor",
+  "source_email": "ap-demo@example.com",
+  "action": "extract_invoice",
+  "invoice_number": "INV-2026-0419",
+  "vendor": "Northwind Logistics Example Ltd.",
+  "currency": "USD",
+  "total_usd": 1480.50,
+  "line_items": [
+    {
+      "sku": "LOG-100",
+      "description": "Freight Handling",
+      "qty": 2,
+      "unit_price": 620.25
+    },
+    {
+      "sku": "LOG-204",
+      "description": "Customs Documentation",
+      "qty": 1,
+      "unit_price": 240.00
+    }
+  ],
+  "metadata": {
+    "environment": "dummy_sandbox",
+    "note": "Synthetic invoice payload only; never store real client PII."
+  }
+}
